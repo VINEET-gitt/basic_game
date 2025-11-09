@@ -2,14 +2,14 @@ import random                                         # USER SIDE CODE STARTS
 import time
 while True:
     print('\n1. SNAKE 🐍\n2. WATER 💧\n3. GUN 🔫\n') 
-    a = int(input('Enter your choice from the above list: '))
-    if a == 1:
+    user_choice = int(input('Enter your choice from the above list: '))
+    if user_choice == 1:
         choice = 'SNAKE 🐍'
         print(f'You chose: {choice}')
-    elif a == 2:
+    elif user_choice == 2:
         choice = 'WATER 💧'
         print(f'You chose: {choice}')
-    elif a == 3:
+    elif user_choice == 3:
         choice = 'GUN 🔫'
         print(f'You chose: {choice}')
     else:
@@ -19,16 +19,16 @@ while True:
 
     print('\nLet my program choose...')                     # COMPUTER SIDE CODE STARTS
     time.sleep(2)
-    b = (random.choice([1, 2, 3]))
-    if b == 1:
-        comp_choice = 'SNAKE 🐍'
-        print(f'My program choosed: {comp_choice}')
-    elif b == 2:
-        comp_choice = 'WATER 💧'
-        print(f'My program choosed: {comp_choice}')
-    elif b == 3:
-        comp_choice = 'GUN 🔫'
-        print(f'My program choosed: {comp_choice}')       # COMPUTER SIDE CODE ENDS
+    comp_choice = (random.choice([1, 2, 3]))
+    if comp_choice == 1:
+        comp_choice1 = 'SNAKE 🐍'
+        print(f'My program choosed: {comp_choice1}')
+    elif comp_choice == 2:
+        comp_choice1 = 'WATER 💧'
+        print(f'My program choosed: {comp_choice1}')
+    elif comp_choice1 == 3:
+        comp_choice1 = 'GUN 🔫'
+        print(f'My program choosed: {comp_choice1}')       # COMPUTER SIDE CODE ENDS
 
     # CODE THAT WILL CHOOSE WHO IS THE WINNER
     result_matrix = [
@@ -36,7 +36,7 @@ while True:
         [2,0,1],
         [1,2,0]
     ]
-    result = result_matrix[a-1][b-1]
+    result = result_matrix[user_choice-1][comp_choice-1]
     if result == 0:
         print("\nIt's a draw! 😐")
     elif result == 1:
